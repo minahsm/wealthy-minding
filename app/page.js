@@ -37,7 +37,7 @@ export default function HomePage() {
       />
       
       <main>
-        <Hero />
+        <Hero /> 
         <Articles />
         <PromoBanner />
         <Contact />

@@ -2,7 +2,7 @@ import Image from "next/image";
 import { Send, Sprout } from "lucide-react";
 import styles from "./PromoBanner.module.css";
 
-const TELEGRAM_URL = "https://t.me/minnaaa_h";
+const TELEGRAM_URL = "https://t.me/wealthy_minding";
 
 export default function PromoBanner() {
   return (

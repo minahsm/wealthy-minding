@@ -39,7 +39,7 @@ export default function ContactPage() {
             <div className={styles.iconWrapper}><Mail size={24} /></div>
             <div>
               <h3>ایمیل</h3>
-              <p>mina.hsm.rzn@gmail.com</p>
+              <p>Example@gmail.com</p>
             </div>
           </a>
 
